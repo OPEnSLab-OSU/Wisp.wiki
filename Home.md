@@ -36,23 +36,6 @@ To address this, OPEnS Lab has developed Wisp, an Arduino-based air quality moni
   <p width="45%" align="center">Figure 2 (Right): Deployed Wisp v1 Unit</p>
 </div>
 
-<!-- omit in toc -->
-## Table of Contents
-- [Operation](#operation)
-- [Wisp V2](#wisp-v2)
-  - [Upgrades from V1](#upgrades-from-v1)
-  - [Wisp V2 Sensor Specs](#wisp-v2-sensor-specs)
-- [Wisp V1](#wisp-v1)
-  - [Wisp V1 Sensor Specs](#wisp-v1-sensor-specs)
-- [Power Consumption](#power-consumption)
-- [Deployment History](#deployment-history)
-- [Resource List](#resource-list)
-  - [Sensor Datasheets](#sensor-datasheets)
-  - [LTE Board](#lte-board)
-  - [SAMD Microcontroller](#samd-microcontroller)
-  - [In-House PCB Schematics](#in-house-pcb-schematics)
-  - [Bill of Materials](#bill-of-materials)
-
 ## Operation
 
 <div align="center">
