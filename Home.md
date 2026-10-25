@@ -133,8 +133,8 @@ Inside the case, a custom 3D printed base plate holds electronics securely in pl
 
 ## Deployment History
 
-For the past four years, Wisp units have been deployed at 44 vineyards in Washington, Oregon, and California in order to monitor air quality.
-This data is currently being analyzed by researchers at Oregon State University, Washington State University Tri Cities, and University of California Davis.
+For the past four years, Wisp units have monitored air quality at 44 vineyards in Washington, Oregon, and California.
+This data is currently being analyzed by researchers at Oregon State University, Washington State University Tri-Cities, and University of California Davis.
 
 ## Resource List
 
